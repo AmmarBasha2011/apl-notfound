@@ -1,0 +1,20 @@
+{
+  "name": "notfound",
+  "package": "sphinx-notfound-page",
+  "version": "1.0.0",
+  "title": "مكتبة notfound للغة APL",
+  "description": "مكتبة notfound للغة APL. كلمات عربية للغة APL تلف حزمة notfound.",
+  "entry": "notfound_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sphinx-notfound-page"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "notfound"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-notfound"
+}
